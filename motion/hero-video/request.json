@@ -1,0 +1,25 @@
+{
+  "taskType": "videoInference",
+  "model": "bytedance:seedance@2.5",
+  "positivePrompt": "Seamless looping product shot of the cake in @Image1. The cake, its strawberries, cream piping, the silver candles and the engraved board stay completely still and unchanged in every frame: same shape, same decoration, nothing added, nothing removed, candles unlit, no flames, no hands, no people, no text appearing. Only the camera moves: a very slow, smooth half-circle arc a few degrees to the right and back, with a slight gentle push-in, so the soft window daylight glides across the cream and the strawberries glisten. Calm, premium bakery advert look, shallow depth of field, steady, no cuts, ending exactly on the opening frame.",
+  "inputs": {
+    "frameImages": [
+      {
+        "image": "<data URI of design/images/edited/hero-whole-cake.jpg>",
+        "frame": "first"
+      },
+      {
+        "image": "<data URI of design/images/edited/hero-whole-cake.jpg>",
+        "frame": "last"
+      }
+    ]
+  },
+  "resolution": "720p",
+  "duration": 5,
+  "settings": {
+    "audio": false
+  },
+  "outputFormat": "MP4",
+  "numberResults": 1,
+  "includeCost": true
+}

@@ -1,0 +1,201 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/*
+ * Vicky Bakery design tokens. Values come from the Pencil file (design/kharkiv-cakes.pen, variables), roles and rules
+ * from DESIGN.md. Two layers: semantic variables in `:root` (cream page) and `.dark` (chocolate bands), mapped to
+ * Tailwind in `@theme inline`. A dark band is the class `dark` on its section: the same tokens switch inside it, so no
+ * component writes a `dark:` colour.
+ */
+
+:root {
+	--background: #f2e6d8;
+	--foreground: #2b1b16;
+	--muted-foreground: #5e4a42;
+	--meta: #6f5a52;
+	--card: #ffffff;
+	--card-foreground: #2b1b16;
+	--border: #ddcdbd;
+	--input: #8f786d;
+	--primary: #3a2620;
+	--primary-foreground: #ffffff;
+	--primary-strong: #2b1b16;
+	--brand: #b8285a;
+	--brand-foreground: #ffffff;
+	--brand-subtle: #fce4ec;
+	--brand-subtle-foreground: #9a1747;
+	--vanilla-subtle: #fff0dc;
+	--vanilla-subtle-foreground: #8a4b00;
+	--error: #b3261e;
+	--success: #2e7d4f;
+	--ring: #b8285a;
+	/* The "lip": a hard 4px shadow under a button, its pressed edge. */
+	--lip-primary: #1a0f0b;
+	--lip-secondary: #dccdc2;
+	/* Chocolate glass for the floating bars and the stollen card; it sits on colour, never over a photo. */
+	--glass: #1f120dd9;
+	--glass-edge: #fbf7f229;
+	/* Cake-layer colours of the filling diagrams (illustration, not UI). */
+	--layer-chocolate-cream: #8a5a44;
+	--layer-caramel-sponge: #c98b4b;
+	--layer-chocolate: #5b3a29;
+	--layer-praline: #a8743f;
+	--layer-mango-ganache: #f7de9a;
+	--layer-mango-sponge: #f2c863;
+	--layer-passion-fruit: #f08a24;
+}
+
+.dark {
+	--background: #24160f;
+	--foreground: #fbf7f2;
+	--muted-foreground: #c9b8ae;
+	--meta: #b5a297;
+	--card: #33211a;
+	--card-foreground: #fbf7f2;
+	--border: #4a352c;
+	--input: #a8968c;
+	--primary: #fbf7f2;
+	--primary-foreground: #2b1b16;
+	--primary-strong: #ffffff;
+	--brand: #f29bb7;
+	--brand-foreground: #2b1b16;
+	--brand-subtle: #4a1a2c;
+	--brand-subtle-foreground: #f9c6d6;
+	--vanilla-subtle: #4a3413;
+	--vanilla-subtle-foreground: #fcdfae;
+	--ring: #f29bb7;
+	--lip-primary: #cdb9ab;
+	--lip-secondary: #1a0f0b;
+}
+
+/* A light band inside a dark one (the layer diagrams sit on vanilla in the chocolate fillings band). */
+.light {
+	--background: #f2e6d8;
+	--foreground: #2b1b16;
+	--muted-foreground: #5e4a42;
+	--vanilla-subtle: #fff0dc;
+	--vanilla-subtle-foreground: #8a4b00;
+}
+
+@theme inline {
+	--font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+	--font-display: var(--font-lora), ui-serif, Georgia, serif;
+	--font-emoji: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--color-muted-foreground: var(--muted-foreground);
+	--color-meta: var(--meta);
+	--color-card: var(--card);
+	--color-card-foreground: var(--card-foreground);
+	--color-border: var(--border);
+	--color-input: var(--input);
+	--color-primary: var(--primary);
+	--color-primary-foreground: var(--primary-foreground);
+	--color-primary-strong: var(--primary-strong);
+	--color-brand: var(--brand);
+	--color-brand-foreground: var(--brand-foreground);
+	--color-brand-subtle: var(--brand-subtle);
+	--color-brand-subtle-foreground: var(--brand-subtle-foreground);
+	--color-vanilla-subtle: var(--vanilla-subtle);
+	--color-vanilla-subtle-foreground: var(--vanilla-subtle-foreground);
+	--color-error: var(--error);
+	--color-success: var(--success);
+	--color-ring: var(--ring);
+	--color-lip-primary: var(--lip-primary);
+	--color-lip-secondary: var(--lip-secondary);
+	--color-glass: var(--glass);
+	--color-glass-edge: var(--glass-edge);
+	--color-layer-chocolate-cream: var(--layer-chocolate-cream);
+	--color-layer-caramel-sponge: var(--layer-caramel-sponge);
+	--color-layer-chocolate: var(--layer-chocolate);
+	--color-layer-praline: var(--layer-praline);
+	--color-layer-mango-ganache: var(--layer-mango-ganache);
+	--color-layer-mango-sponge: var(--layer-mango-sponge);
+	--color-layer-passion-fruit: var(--layer-passion-fruit);
+}
+
+@theme {
+	/* Radii from Pencil: control 16, inner (photos, cards in a cell) 20, card 28. */
+	--radius-control: 1rem;
+	--radius-inner: 1.25rem;
+	--radius-card: 1.75rem;
+
+	/* The ruled grid: 1280 of cells plus the two 1px outer rules. */
+	--container-page: 80.125rem;
+
+	--shadow-lip-primary: 0 4px 0 var(--lip-primary);
+	--shadow-lip-secondary: 0 4px 0 var(--lip-secondary);
+
+	--ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+	/*
+	 * Type steps with leading and tracking fitted to Lora (headings) and Geist (text). Cyrillic Й and Ї carry marks
+	 * above the cap height, so two-line headings never go under 1.08.
+	 */
+	--text-xs: 0.75rem;
+	--text-xs--line-height: 1.35;
+	--text-sm: 0.875rem;
+	--text-sm--line-height: 1.45;
+	--text-base: 1rem;
+	--text-base--line-height: 1.55;
+	--text-lg: 1.125rem;
+	--text-lg--line-height: 1.5;
+	--text-xl: 1.25rem;
+	--text-xl--line-height: 1.45;
+	--text-2xl: 1.5rem;
+	--text-2xl--line-height: 1.25;
+	--text-2xl--letter-spacing: -0.005em;
+	--text-3xl: 1.875rem;
+	--text-3xl--line-height: 1.15;
+	--text-3xl--letter-spacing: -0.01em;
+	--text-4xl: 2.25rem;
+	--text-4xl--line-height: 1.12;
+	--text-4xl--letter-spacing: -0.015em;
+	--text-5xl: 3rem;
+	--text-5xl--line-height: 1.1;
+	--text-5xl--letter-spacing: -0.02em;
+	--text-6xl: 3.75rem;
+	--text-6xl--line-height: 1.08;
+	--text-6xl--letter-spacing: -0.02em;
+}
+
+@layer base {
+	* {
+		border-color: var(--border);
+	}
+
+	/*
+	 * Anchors and focused elements clear the fixed bars: the bottom order bar on phones, the floating header from lg
+	 * (on phones the header scrolls away with the hero).
+	 */
+	html {
+		scroll-behavior: smooth;
+		scroll-padding-top: 1rem;
+		scroll-padding-bottom: 6rem;
+	}
+
+	@media (width >= 64rem) {
+		html {
+			scroll-padding-top: 6rem;
+			scroll-padding-bottom: 1rem;
+		}
+	}
+
+	/* A band that switches the theme also resets the text colour it would otherwise inherit from the page. */
+	body,
+	.dark,
+	.light {
+		color: var(--foreground);
+	}
+
+	body {
+		background-color: var(--background);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		html {
+			scroll-behavior: auto;
+		}
+	}
+}

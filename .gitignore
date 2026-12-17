@@ -1,0 +1,48 @@
+# dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# next.js
+apps/*/.next/
+apps/*/out/
+apps/*/build
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+
+# local env files
+.env
+.env*.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Camera originals and HyperFrames working renders — never in git or the deploy.
+/assets/*.MOV
+/assets/*.mov
+/motion/**/renders/
+/motion/**/node_modules/
+/motion/hyperframes/*/.hyperframes/
+
+# Browser-automation artefacts
+/.playwright-mcp/
+
+# Contract with the client — never in git
+/contract/
+
+
+# Public repo (owner, 2026-12-17): client originals and the internal brief stay local.
+/assets/
+/docs/brief.md
+/docs/client-followup.md
+# Unedited copies of client originals; the retouched ones in design/images/edited/ are published.
+/design/images/*.jpg
+# Agent skills are installed per machine (symlinks into a local tools checkout and vendored third-party packs).
+/.claude/skills/

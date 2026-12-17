@@ -1,0 +1,17 @@
+{
+	"name": "kharkiv-cakes",
+	"private": true,
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"dev": "pnpm --filter web dev",
+		"build": "pnpm --filter web build",
+		"start": "pnpm --filter web start",
+		"lint": "pnpm --filter web lint",
+		"lint:fix": "pnpm --filter web lint:fix",
+		"ts:check": "pnpm --filter web ts:check",
+		"format": "pnpm --filter web format",
+		"format:check": "pnpm --filter web format:check"
+	}
+}
