@@ -15,7 +15,6 @@ const lora = Lora({subsets: ["latin", "cyrillic"], display: "swap", variable: "-
 export const metadata: Metadata = {
 	metadataBase: new URL(SITE_URL),
 	title: `Торти на замовлення у Харкові | ${SITE_NAME}`,
-	robots: {index: false, follow: false},
 	openGraph: {locale: SITE_LOCALE, siteName: SITE_NAME},
 }
 
