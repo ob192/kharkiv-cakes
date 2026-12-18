@@ -11,10 +11,25 @@ export type TProductLayer = {
 	className: string
 }
 
+/** What the price in a `TProductOffer` is for: a kilogram of cake or one item (a whole Napoleon, a cupcake). */
+export enum ProductPriceUnit {
+	Kilogram = "KGM",
+	Item = "C62",
+}
+
+/** A price as a number for JSON-LD offers; the text next to it on the page is the same fact. */
+export type TProductOffer = {
+	price: number
+	unit: ProductPriceUnit
+	/** «від 120 грн»: the price is a minimum. */
+	isMinPrice?: boolean
+}
+
 type TProductFillingBase = {
 	id: string
 	name: string
 	price: string
+	offer: TProductOffer
 	composition: string
 	minWeight: string
 }
@@ -27,4 +42,5 @@ export type TProductFilling =
 export type TProductAlsoItem = {
 	name: string
 	price?: string
+	offer?: TProductOffer
 }

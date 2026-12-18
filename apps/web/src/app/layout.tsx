@@ -4,6 +4,8 @@ import type {ReactNode} from "react"
 import type {Metadata} from "next"
 import {Geist, Lora} from "next/font/google"
 
+import {SEO_PAGES, SEO_SHARE_IMAGE} from "@/widgets/seo/seo-page/constants"
+
 import {SITE_LOCALE, SITE_NAME, SITE_URL} from "@/shared/constants/site"
 import {AnalyticsProvider} from "@/providers/analytics-provider"
 
@@ -11,11 +13,14 @@ import {AnalyticsProvider} from "@/providers/analytics-provider"
 const geist = Geist({subsets: ["latin", "cyrillic"], display: "swap", variable: "--font-geist"})
 const lora = Lora({subsets: ["latin", "cyrillic"], display: "swap", variable: "--font-lora"})
 
-/** Placeholder metadata; title and description by the SEO rules arrive with the copy deck (phase 1). */
+/** Site-wide defaults; each page sets its own title, description and canonical through `getSeoPageMetadata`. */
 export const metadata: Metadata = {
 	metadataBase: new URL(SITE_URL),
-	title: `Торти на замовлення у Харкові | ${SITE_NAME}`,
-	openGraph: {locale: SITE_LOCALE, siteName: SITE_NAME},
+	title: {default: SEO_PAGES.home.title, template: `%s — ${SITE_NAME}`},
+	description: SEO_PAGES.home.description,
+	applicationName: SITE_NAME,
+	formatDetection: {telephone: false},
+	openGraph: {type: "website", locale: SITE_LOCALE, siteName: SITE_NAME, images: [SEO_SHARE_IMAGE]},
 }
 
 export default function RootLayout({children}: {children: ReactNode}) {

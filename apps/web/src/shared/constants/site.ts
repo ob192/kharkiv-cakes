@@ -3,15 +3,16 @@
  * them. Every value comes from `docs/brief.md`; `[A<n>]` marks a working assumption from its «Working assumptions».
  */
 
-/** The site's address: `NEXT_PUBLIC_SITE_URL` once there is a domain; until then Vercel's production host. */
-export const SITE_URL =
-	process.env.NEXT_PUBLIC_SITE_URL ??
-	(process.env.VERCEL_PROJECT_PRODUCTION_URL
-		? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-		: "http://localhost:3140")
+/**
+ * Domain placeholder (owner, 2026-12-18): there is no domain yet. Canonical, Open Graph, sitemap, robots and JSON-LD
+ * all read this one constant; once the domain is bought, set `NEXT_PUBLIC_SITE_URL` in Vercel (or change it here).
+ */
+export const SITE_URL_PLACEHOLDER = "https://example.com"
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || SITE_URL_PLACEHOLDER
 /** [A1] Printed on the cake boards in her photos. */
 export const SITE_NAME = "Vicky Bakery"
 export const SITE_LOCALE = "uk_UA"
+export const SITE_LANGUAGE = "uk"
 export const SITE_CITY = "Харків"
 /** [A2] District only; the exact pickup address is given when the order is confirmed. */
 export const SITE_DISTRICT = "Основʼянський район"

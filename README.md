@@ -30,8 +30,7 @@ Open http://localhost:3140. The dev server also serves `/playground`, a living r
 | Command                                   | What it does                                          |
 | ----------------------------------------- | ----------------------------------------------------- |
 | `pnpm dev -p 3140`                        | dev server                                            |
-| `pnpm build`                              | production build (needs `NEXT_PUBLIC_SITE_URL`)       |
-| `ALLOW_LOCAL_SITE_URL=1 pnpm build`       | local build without a public address                  |
+| `pnpm build`                              | production build                                      |
 | `pnpm lint` / `pnpm ts:check`             | ESLint / TypeScript                                   |
 | `pnpm format`                             | Prettier (tabs, no semicolons, Tailwind class sorting) |
 | `node .claude/scripts/design-lint.mjs`    | design linter: tokens, spacing, contrast rules        |
@@ -42,7 +41,7 @@ Set in `apps/web/.env.local` locally and in the Vercel project for previews and 
 
 | Variable                    | Purpose                                                                      |
 | --------------------------- | ---------------------------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL`      | Public address; baked into canonical URLs, Open Graph, sitemap and JSON-LD. A production build fails without it |
+| `NEXT_PUBLIC_SITE_URL`      | Public address; baked into canonical URLs, Open Graph, sitemap and JSON-LD. Empty: the placeholder `https://example.com` from `SITE_URL_PLACEHOLDER` (no domain yet) |
 | `NEXT_PUBLIC_GTM_ID`        | Google Tag Manager container. When set, GTM is the only script loaded and owns every tag |
 | `NEXT_PUBLIC_GA_ID`         | GA4 measurement ID, loaded directly through gtag.js when there is no GTM     |
 | `NEXT_PUBLIC_META_PIXEL_ID` | Meta Pixel, loaded directly when there is no GTM                             |
