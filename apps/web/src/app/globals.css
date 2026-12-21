@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 
 /*
- * Vicky Bakery design tokens. Values come from the Pencil file (design/kharkiv-cakes.pen, variables), roles and rules
+ * victoriyacake design tokens. Values come from the Pencil file (design/kharkiv-cakes.pen, variables), roles and rules
  * from DESIGN.md. Two layers: semantic variables in `:root` (cream page) and `.dark` (chocolate bands), mapped to
  * Tailwind in `@theme inline`. A dark band is the class `dark` on its section: the same tokens switch inside it, so no
  * component writes a `dark:` colour.

@@ -136,7 +136,6 @@ export const PlaygroundReference = () => (
 			<ul className="flex list-disc flex-col gap-2 pl-5 text-base text-muted-foreground">
 				<li>Ціна панетоне — TBD (на сайті без ціни).</li>
 				<li>Фото штолена в hero — TBD: Вікторія має підтвердити, що це її штолен (IMG_0303).</li>
-				<li>Назва бренду: Vicky Bakery чи victoriyacake — TBD [A1].</li>
 				<li>Скріншоти відгуків не показуються, поки їх не обрізано (імена, інтерфейс Instagram).</li>
 			</ul>
 		</PlaygroundReferenceBlock>

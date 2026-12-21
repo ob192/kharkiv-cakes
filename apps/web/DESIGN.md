@@ -1,4 +1,4 @@
-# Design — Vicky Bakery
+# Design — victoriyacake
 
 Status: plan approved by the owner 2026-12-17; drawn first in Pencil (`design/kharkiv-cakes.pen`: pages Tokens,
 Components, Sample screen, Hero (3 variants), Landing (first full page, superseded), **Landing v2** (the current
@@ -61,7 +61,7 @@ gradient on the page (owner's glass direction; overrides landing-page-design B4 
 
 Two families via `next/font` (latin + cyrillic, self-hosted, `display: swap`):
 
-- **Lora** (display serif, 500–600): headings, cake names, the wordmark «Vicky Bakery». Soft, bakery-warm, reads well
+- **Lora** (display serif, 500–600): headings, cake names, the wordmark «victoriyacake». Soft, bakery-warm, reads well
   in Cyrillic. Never italic.
 - **Geist** (400–600): body, buttons, labels, everything interactive.
 
@@ -174,7 +174,7 @@ Primitives in `src/shared/components/ui/` (kebab-case files, shadcn on `radix-ui
 | `eyebrow` → `Eyebrow` | — | `text-xs` semibold uppercase `tracking-wider`, `text-meta` |
 | `glass` → `Glass` | — | the chocolate glass surface, forces `dark` |
 | `accordion` → `Accordion*` | — | Radix, FAQ: rows divided by rules, round plus/minus toggle (filled primary when open) |
-| `wordmark` (`shared/components/`) → `Wordmark` | — | «Vicky Bakery» in Lora 600, `text-brand`; no logo exists (A1) |
+| `wordmark` (`shared/components/`) → `Wordmark` | — | «victoriyacake» in Lora 600, `text-brand`; no logo exists (A1) |
 
 Facts live in `entities/product` (prices, fillings, stollen, cupcake, «Також печемо») and `entities/review`
 (`ReviewCard`); sections in `widgets/home/home-*`, chrome in `widgets/layout/layout-*`.

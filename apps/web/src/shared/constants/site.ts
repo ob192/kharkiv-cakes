@@ -10,7 +10,7 @@
 export const SITE_URL_PLACEHOLDER = "https://example.com"
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || SITE_URL_PLACEHOLDER
 /** [A1] Printed on the cake boards in her photos. */
-export const SITE_NAME = "Vicky Bakery"
+export const SITE_NAME = "victoriyacake"
 export const SITE_LOCALE = "uk_UA"
 export const SITE_LANGUAGE = "uk"
 export const SITE_CITY = "Харків"

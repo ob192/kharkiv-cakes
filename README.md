@@ -1,4 +1,4 @@
-# Vicky Bakery — cakes to order in Kharkiv
+# victoriyacake — cakes to order in Kharkiv
 
 Landing page for a home confectionery in Kharkiv, Ukraine: custom cakes made from the customer's photo, five
 fillings, cupcakes and a seasonal German stollen. Visitors come from Meta ads, look at the work, prices and
