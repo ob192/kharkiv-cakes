@@ -32,7 +32,7 @@
 	/* The "lip": a hard 4px shadow under a button, its pressed edge. */
 	--lip-primary: #1a0f0b;
 	--lip-secondary: #dccdc2;
-	/* Chocolate glass for the floating bars and the stollen card; it sits on colour, never over a photo. */
+	/* Chocolate glass for the floating bars and the hero cake card; it sits on colour, never over a photo. */
 	--glass: #1f120dd9;
 	--glass-edge: #fbf7f229;
 	/* Cake-layer colours of the filling diagrams (illustration, not UI). */

@@ -12,11 +12,11 @@ export const NAVIGATION_SECTION_ID = {
 	finalCta: "final-cta",
 } as const
 
-/** Header menu (owner, 2026-12-17): the stollen first while it is December, reviews second like on the page. */
+/** Header menu: reviews first like on the page. */
 export const NAVIGATION_LINKS = [
-	{label: "Штолен", id: NAVIGATION_SECTION_ID.hero},
 	{label: "Відгуки", id: NAVIGATION_SECTION_ID.reviews},
 	{label: "Торти", id: NAVIGATION_SECTION_ID.custom},
 	{label: "Начинки", id: NAVIGATION_SECTION_ID.fillings},
+	{label: "Капкейки", id: NAVIGATION_SECTION_ID.cupcakes},
 	{label: "Питання", id: NAVIGATION_SECTION_ID.faq},
 ]

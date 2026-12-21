@@ -1,9 +1,9 @@
 import Image from "next/image"
 import {CakeSlice} from "lucide-react"
 
-import {PRODUCT_STOLLEN} from "@/entities/product/constants"
+import {PRODUCT_CAKE_HERO_PHOTO} from "@/entities/product/constants"
 import {HOME_HERO_EYEBROW, HOME_HERO_FACT, HOME_HERO_LEAD, HOME_HERO_TITLE} from "@/widgets/home/home-hero/constants"
-import {HomeHeroStollenCard} from "@/widgets/home/home-hero/ui/HomeHeroStollenCard"
+import {HomeHeroCakeCard} from "@/widgets/home/home-hero/ui/HomeHeroCakeCard"
 
 import {buttonVariants} from "@/shared/components/ui/button"
 import {Eyebrow} from "@/shared/components/ui/eyebrow"
@@ -13,9 +13,8 @@ import {SITE_ORDER_URL, SITE_PHONE, SITE_PHONE_HREF} from "@/shared/constants/si
 import {AnalyticsEvent} from "@/shared/types/analytics"
 
 /**
- * Chocolate band under the floating header. The H1 names the cakes (owner: the stollen is the December extra, not
- * the product); the row below shows the stollen photo with its card beside it, never glass over the photo.
- * The photo is a retouch of IMG_0303 that Victoria still has to confirm as hers before launch.
+ * Chocolate band under the floating header. The H1 names the cakes; the row below shows a cake photo with its card
+ * beside it, never glass over the photo.
  */
 export const HomeHero = () => (
 	<section
@@ -72,8 +71,8 @@ export const HomeHero = () => (
 				<div className="px-6 pt-8 lg:col-span-2 lg:p-8">
 					<div className="relative aspect-3/2 overflow-hidden rounded-inner lg:aspect-auto lg:h-full lg:min-h-96">
 						<Image
-							src={PRODUCT_STOLLEN.photo.src}
-							alt={PRODUCT_STOLLEN.photo.alt}
+							src={PRODUCT_CAKE_HERO_PHOTO.src}
+							alt={PRODUCT_CAKE_HERO_PHOTO.alt}
 							fill
 							preload
 							sizes="(min-width: 1282px) 790px, (min-width: 1024px) 62vw, 100vw"
@@ -82,7 +81,7 @@ export const HomeHero = () => (
 					</div>
 				</div>
 				<div className="px-6 py-8 lg:p-8">
-					<HomeHeroStollenCard />
+					<HomeHeroCakeCard />
 				</div>
 			</div>
 		</div>

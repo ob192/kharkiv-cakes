@@ -1,17 +1,17 @@
-import {PRODUCT_PRICE, PRODUCT_STOLLEN} from "@/entities/product/constants"
+import {PRODUCT_CAKE_MIN_WEIGHT, PRODUCT_CUPCAKE, PRODUCT_PRICE} from "@/entities/product/constants"
 
 import {SITE_MAKER_NAME} from "@/shared/constants/site"
 
-/** December hero [A17]: the H1 names the cakes all year; in January only the eyebrow and the lead's second sentence change. */
-export const HOME_HERO_EYEBROW = "У грудні — штолен"
-export const HOME_HERO_TITLE = "Торти на замовлення в Харкові"
-export const HOME_HERO_LEAD = `Торти за вашим фото, пʼять начинок, ${PRODUCT_PRICE.cakeFromPerKg}. У грудні — німецький штолен з марципаном, ${PRODUCT_STOLLEN.price} за ${PRODUCT_STOLLEN.weight}.`
-export const HOME_HERO_FACT = `Торти й штолен пече кондитерка ${SITE_MAKER_NAME}. Замовлення приймаємо в Instagram цілодобово.`
+/** Hero, the all-year variant from docs/copy/landing.uk.md (section 2, «з січня»). */
+export const HOME_HERO_EYEBROW = "Кондитерка Вікторія, Харків"
+export const HOME_HERO_TITLE = "Торти на замовлення в Харкові"
+export const HOME_HERO_LEAD = `Торти за вашим фото, пʼять начинок, ${PRODUCT_PRICE.cakeFromPerKg}. Капкейки — ${PRODUCT_CUPCAKE.price}.`
+export const HOME_HERO_FACT = `Торти пече кондитерка ${SITE_MAKER_NAME}. Замовлення приймаємо в Instagram цілодобово.`
 
-export const HOME_HERO_STOLLEN_CHIP = "Сезонне, грудень"
-export const HOME_HERO_STOLLEN_TEXT = "Самовивіз в Основʼянському районі або доставка в будь-який район Харкова."
-export const HOME_HERO_STOLLEN_SPECS = [
-	{key: "Вага", value: PRODUCT_STOLLEN.weight},
-	{key: "Ціна", value: PRODUCT_STOLLEN.price},
-	{key: "Коли", value: PRODUCT_STOLLEN.season},
+export const HOME_HERO_CAKE_TITLE = `Торт від ${PRODUCT_CAKE_MIN_WEIGHT}`
+export const HOME_HERO_CAKE_TEXT = "Самовивіз в Основʼянському районі або доставка в будь-який район Харкова."
+export const HOME_HERO_CAKE_SPECS = [
+	{key: "Ціна", value: PRODUCT_PRICE.cakeFromPerKg},
+	{key: "Мінімум", value: PRODUCT_CAKE_MIN_WEIGHT},
+	{key: "Замовляти", value: "за тиждень"},
 ]

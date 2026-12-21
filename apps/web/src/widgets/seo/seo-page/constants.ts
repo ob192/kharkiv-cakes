@@ -3,15 +3,14 @@ import {SITE_NAME} from "@/shared/constants/site"
 import type {TSeoPage} from "@/widgets/seo/seo-page/types"
 
 /**
- * Titles and descriptions from docs/copy/seo.uk.md. December variant [A17]: the page shows the stollen; from January
- * switch the home page to «Торти на замовлення в Харкові — victoriyacake» and the January description.
+ * Titles and descriptions from docs/copy/seo.uk.md, the all-year variant («з січня»).
  */
 export const SEO_PAGES = {
 	home: {
 		path: "/",
-		title: `Торти на замовлення і штолен у Харкові — ${SITE_NAME}`,
+		title: `Торти на замовлення в Харкові — ${SITE_NAME}`,
 		description:
-			"Торти на замовлення в Харкові: бісквітні й мусові, дизайн за вашим фото, пʼять начинок. До Різдва — німецький штолен. Самовивіз або доставка.",
+			"Торти на замовлення в Харкові: бісквітні, мусові, Наполеон. Дизайн — за вашим фото, пʼять начинок на вибір. Самовивіз або доставка в будь-який район.",
 		openGraphTitle: `Торти на замовлення в Харкові — ${SITE_NAME}`,
 		openGraphDescription:
 			"Бісквітні й мусові торти за вашим фото. Самовивіз або доставка в будь-який район Харкова.",

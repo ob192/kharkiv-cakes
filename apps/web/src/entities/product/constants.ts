@@ -11,7 +11,6 @@ export const PRODUCT_PRICE = {
 	cakeFromPerKg: "від 1 250 грн за кг",
 	mangoPerKg: "1 325 грн за кг",
 	napoleon: "1 250 грн за 2 кг",
-	stollen: "800 грн",
 	cupcake: "88 грн за штуку",
 	pastry: "від 120 грн",
 	cookies: "350 грн за 12 шт.",
@@ -22,7 +21,6 @@ export const PRODUCT_OFFER = {
 	cakePerKg: {price: 1250, unit: ProductPriceUnit.Kilogram},
 	mangoPerKg: {price: 1325, unit: ProductPriceUnit.Kilogram},
 	napoleon: {price: 1250, unit: ProductPriceUnit.Item},
-	stollen: {price: 800, unit: ProductPriceUnit.Item},
 	cupcake: {price: 88, unit: ProductPriceUnit.Item},
 	pastry: {price: 120, unit: ProductPriceUnit.Item, isMinPrice: true},
 	cookies: {price: 350, unit: ProductPriceUnit.Item},
@@ -31,20 +29,13 @@ export const PRODUCT_OFFER = {
 export const PRODUCT_CAKE_MIN_WEIGHT = "1,5 кг"
 export const PRODUCT_NAPOLEON_MIN_WEIGHT = "2 кг"
 
-export const PRODUCT_STOLLEN = {
-	name: "Штолен",
-	weight: "750 г",
-	price: PRODUCT_PRICE.stollen,
-	offer: PRODUCT_OFFER.stollen,
-	season: "Печемо в грудні",
-	composition: "Марципан, мигдаль, родзинки, курага й апельсинові цукати.",
-	photo: {
-		src: "/media/cakes/shtolen-marcypan.jpg",
-		alt: "Штолен, посипаний цукровою пудрою, і два відрізані шматки з марципаном, родзинками й цукатами",
-		width: 1600,
-		height: 1067,
-	} satisfies TProductPhoto,
-}
+/** The hero photo: a whole cake from above. */
+export const PRODUCT_CAKE_HERO_PHOTO = {
+	src: "/media/cakes/tort-polunytsia-beze.jpg",
+	alt: "Білий торт згори: вінок з полуниці, кумквату, шоколаду, безе і цукерок",
+	width: 1600,
+	height: 1600,
+} satisfies TProductPhoto
 
 export const PRODUCT_CUPCAKE = {
 	name: "Капкейки",

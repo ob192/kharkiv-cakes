@@ -1,4 +1,4 @@
-import {PRODUCT_ALSO_LIST, PRODUCT_CUPCAKE, PRODUCT_FILLING_LIST, PRODUCT_STOLLEN} from "@/entities/product/constants"
+import {PRODUCT_ALSO_LIST, PRODUCT_CUPCAKE, PRODUCT_FILLING_LIST} from "@/entities/product/constants"
 import type {TProductOffer} from "@/entities/product/types"
 import {ProductPriceUnit} from "@/entities/product/types"
 import {getJsonLdUrl} from "@/shared/utils/json-ld"
@@ -29,11 +29,6 @@ export const getProductJsonLdOfferCatalog = () => ({
 			getProductJsonLdOffer(filling.name, filling.composition, filling.offer),
 		),
 		getProductJsonLdOffer(PRODUCT_CUPCAKE.name, PRODUCT_CUPCAKE.composition, PRODUCT_CUPCAKE.offer),
-		getProductJsonLdOffer(
-			`${PRODUCT_STOLLEN.name}, ${PRODUCT_STOLLEN.weight}`,
-			PRODUCT_STOLLEN.composition,
-			PRODUCT_STOLLEN.offer,
-		),
 		...PRODUCT_ALSO_LIST.flatMap((item) =>
 			item.offer ? [getProductJsonLdOffer(item.name, undefined, item.offer)] : [],
 		),
